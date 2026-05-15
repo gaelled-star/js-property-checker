@@ -1,1 +1,1 @@
-<img width="563" height="312" alt="js-property-checker" src="https://github.com/user-attachments/assets/7a3534fb-a736-42e8-b75f-496317c23bb5" />
+<img width="552" height="310" alt="js-property-checker" src="https://github.com/user-attachments/assets/fec83f16-4967-4813-ae17-bfc0942bd2a2" />
